@@ -1,0 +1,4 @@
+speechrecognition
+ollama
+pyttsx3
+pyaudio
